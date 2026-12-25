@@ -67,7 +67,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: ciweihaha/TV
-          ref: f38f40ea4
+          ref: f38f40ea44ea663e95cee76a9fda9275929c29c8
           path: stubs-repo
           fetch-depth: 1
           sparse-checkout: scripts/media3-stubs
